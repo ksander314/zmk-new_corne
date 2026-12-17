@@ -55,7 +55,9 @@ ln -sf "$PWD/hammerspoon/init.lua" ~/.hammerspoon/init.lua
 
 [`hammerspoon/init.lua`](hammerspoon/init.lua) sets the input source on `Hyper+1` / `Hyper+2` and reports every switch to Emacs (`my/klog-set-layout`, when Emacs defines it).
 
-It also moves windows with `Ctrl+Alt+Shift` + the 5-way: `←` / `→` carries the focused window to the neighbouring Desktop (it goes once the keys are released), `↑` / `↓` to the monitor above or below. SPEC + the 5-way sends F16-F19 for the same four moves, with nothing to release. Without Shift the same keys move the focus: `←` / `→` cycle through the windows of the monitor, `↑` / `↓` go to the monitor above or below.
+It needs no Accessibility permission: when macOS asks which apps Hammerspoon may control, Cancel is fine. It also restarts the Dock once a monitor comes back, so that the Desktops of that monitor switch again.
+
+The window moves it used to do (`Ctrl+Alt(+Shift)` + the 5-way, F16-F19 from SPEC + the 5-way) were removed: they needed Hammerspoon to control every app. The last revision with them is the parent of the commit that removed them.
 
 #### Linux (GNOME)
 
